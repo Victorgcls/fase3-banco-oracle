@@ -1,0 +1,11 @@
+farm_id,region,crop_type,soil_moisture,soil_ph,temperature_c,rainfall_mm,humidity,sunlight_hours,irrigation_type,fertilizer_type,sensor_date,yield_kg_per_hectare
+1,Sudeste,Soja,38.50,6.20,27.40,82.30,68.00,7.50,Gotejamento,NPK,2026-03-01,3520.75
+2,Sul,Milho,42.10,5.90,24.80,95.00,72.50,6.80,Aspersao,Organico,2026-03-02,4180.20
+3,Centro-Oeste,Algodao,31.70,6.50,29.60,64.20,61.30,8.20,Pivo central,NPK,2026-03-03,2875.00
+4,Nordeste,Feijao,28.40,5.70,32.10,35.80,55.60,9.10,Gotejamento,Composto,2026-03-04,1980.45
+5,Norte,Mandioca,46.20,6.10,30.30,120.50,80.20,5.90,Aspersao,Organico,2026-03-05,5120.10
+6,Sudeste,Cafe,35.80,6.30,25.70,78.40,66.90,7.20,Gotejamento,NPK,2026-03-06,2640.30
+7,Sul,Trigo,39.90,6.00,22.50,88.60,70.10,6.50,Pivo central,Organico,2026-03-07,3760.00
+8,Centro-Oeste,Soja,33.60,6.40,28.20,101.70,63.80,8.00,Aspersao,NPK,2026-03-08,4015.90
+9,Nordeste,Milho,26.90,5.60,33.40,42.10,52.40,9.40,Gotejamento,Composto,2026-03-09,2210.65
+10,Norte,Arroz,49.30,6.70,29.10,135.20,84.50,5.70,Pivo central,NPK,2026-03-10,5485.35

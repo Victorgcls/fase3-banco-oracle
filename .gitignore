@@ -1,0 +1,22 @@
+# VS Code
+.vscode/
+
+# Arquivos temporarios
+*.tmp
+*.log
+*.bak
+*.swp
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python, caso algum teste local seja feito
+__pycache__/
+*.pyc
+
+# Ambiente virtual
+.venv/
+venv/
+env/
